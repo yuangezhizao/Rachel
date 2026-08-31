@@ -1,0 +1,4 @@
+{
+  "name": "RachelSDK (PlatformIO / ESP32-S3)",
+  "install": "bash .cursor/install.sh"
+}
